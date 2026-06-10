@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>exemplo do-while com js</title>
+</head>
+<body>
+    <button onclick="perguntar()">Perguntar</button>
+    <script>
+        function perguntar() {
+            let nome
+            let resposta
+
+            do{
+                //rotina para salvar dados do cliente
+                nome = prompt('digite o seu nome:')
+                idade = prompt('digite a sua idade:')
+                email = prompt('digite o seu email:')
+
+                resposta = prompt("quer continuar cadrastando?")
+            }
+                while (resposta == 'sim');
+        }
+                
+        
+    </script>
+</body>
+</html>
